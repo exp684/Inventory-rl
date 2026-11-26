@@ -83,8 +83,7 @@ Simulating these tables gives the same per-seed costs as the original agents. `p
 
 ## License
 
-[To be chosen, e.g. MIT.]
+
 
 ## Citation
 
-[To be added after acceptance.]
