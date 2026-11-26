@@ -2,7 +2,7 @@
 
 This repository reproduces **Table 1** of the paper
 
-> *Beyond Stationary (s,S) Policies: Learning Demand-Dependent Inventory Policies under Correlated and Volatile Demand*, Iván G. Peña-Arenas and Romain Guillaume. Submitted to the 16th IFAC Symposium on Information Control Problems in Manufacturing (INCOM 2027), Nantes, France.
+> *Beyond Stationary (s,S) Policies: Learning Demand-Dependent Inventory Policies under Correlated and Volatile Demand*, Iván G. Peña-Arenas and Romain Guillaume. Submitted to the 19th IFAC Symposium on Information, Control and Optimisation in Manufacturing (INCOM 2027), Nantes, France.
 
 It evaluates, on the 10 test demand series of the paper, the following policies:
 - the best **(s,S)** policy, which is the reference cost;
