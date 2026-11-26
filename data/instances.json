@@ -1,0 +1,470 @@
+{
+ "horizon": 50000,
+ "test_seeds": [
+  1001,
+  1002,
+  1003,
+  1004,
+  1005,
+  1006,
+  1007,
+  1008,
+  1009,
+  1010
+ ],
+ "train_seeds": [
+  0,
+  1,
+  2
+ ],
+ "instances": [
+  {
+   "tag": "iid_mu5_K20_p10_tau2",
+   "demand": "iid",
+   "mu": 5,
+   "K": 20,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 20.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "iid"
+   },
+   "sS": [
+    9,
+    22
+   ],
+   "Qr": [
+    16,
+    9
+   ],
+   "rl_policies": "rl_policies/iid_mu5_K20_p10_tau2.npz"
+  },
+  {
+   "tag": "iid_mu5_K5_p10_tau2",
+   "demand": "iid",
+   "mu": 5,
+   "K": 5,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 5.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "iid"
+   },
+   "sS": [
+    10,
+    16
+   ],
+   "Qr": [
+    9,
+    10
+   ],
+   "rl_policies": "rl_policies/iid_mu5_K5_p10_tau2.npz"
+  },
+  {
+   "tag": "iid_mu5_K80_p10_tau2",
+   "demand": "iid",
+   "mu": 5,
+   "K": 80,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 80.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "iid"
+   },
+   "sS": [
+    7,
+    34
+   ],
+   "Qr": [
+    31,
+    7
+   ],
+   "rl_policies": "rl_policies/iid_mu5_K80_p10_tau2.npz"
+  },
+  {
+   "tag": "iid_mu5_K20_p5_tau2",
+   "demand": "iid",
+   "mu": 5,
+   "K": 20,
+   "p": 5,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 20.0,
+    "backorder_cost": 5.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "iid"
+   },
+   "sS": [
+    7,
+    21
+   ],
+   "Qr": [
+    17,
+    7
+   ],
+   "rl_policies": "rl_policies/iid_mu5_K20_p5_tau2.npz"
+  },
+  {
+   "tag": "iid_mu5_K20_p50_tau2",
+   "demand": "iid",
+   "mu": 5,
+   "K": 20,
+   "p": 50,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 20.0,
+    "backorder_cost": 50.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "iid"
+   },
+   "sS": [
+    12,
+    26
+   ],
+   "Qr": [
+    15,
+    12
+   ],
+   "rl_policies": "rl_policies/iid_mu5_K20_p50_tau2.npz"
+  },
+  {
+   "tag": "iid_mu20_K80_p10_tau2",
+   "demand": "iid",
+   "mu": 20,
+   "K": 80,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 240,
+    "backorder_level": 80,
+    "multiple": 4,
+    "holding_cost": 1,
+    "Fixed_cost": 80.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 20,
+    "std_dev": 8.0,
+    "dmax": 60,
+    "d0": 20,
+    "demand_type": "iid"
+   },
+   "sS": [
+    36,
+    92
+   ],
+   "Qr": [
+    64,
+    37
+   ],
+   "rl_policies": "rl_policies/iid_mu20_K80_p10_tau2.npz"
+  },
+  {
+   "tag": "iid_mu100_K400_p10_tau2",
+   "demand": "iid",
+   "mu": 100,
+   "K": 400,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 1200,
+    "backorder_level": 400,
+    "multiple": 20,
+    "holding_cost": 1,
+    "Fixed_cost": 400.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 100,
+    "std_dev": 40.0,
+    "dmax": 300,
+    "d0": 100,
+    "demand_type": "iid"
+   },
+   "sS": [
+    182,
+    456
+   ],
+   "Qr": [
+    340,
+    183
+   ],
+   "rl_policies": "rl_policies/iid_mu100_K400_p10_tau2.npz"
+  },
+  {
+   "tag": "garch_mu5_K20_p10_tau2",
+   "demand": "garch",
+   "mu": 5,
+   "K": 20,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 20.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "garch"
+   },
+   "sS": [
+    9,
+    23
+   ],
+   "Qr": [
+    18,
+    9
+   ],
+   "rl_policies": "rl_policies/garch_mu5_K20_p10_tau2.npz"
+  },
+  {
+   "tag": "garch_mu5_K5_p10_tau2",
+   "demand": "garch",
+   "mu": 5,
+   "K": 5,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 5.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "garch"
+   },
+   "sS": [
+    10,
+    16
+   ],
+   "Qr": [
+    10,
+    11
+   ],
+   "rl_policies": "rl_policies/garch_mu5_K5_p10_tau2.npz"
+  },
+  {
+   "tag": "garch_mu5_K80_p10_tau2",
+   "demand": "garch",
+   "mu": 5,
+   "K": 80,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 80.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "garch"
+   },
+   "sS": [
+    7,
+    37
+   ],
+   "Qr": [
+    32,
+    7
+   ],
+   "rl_policies": "rl_policies/garch_mu5_K80_p10_tau2.npz"
+  },
+  {
+   "tag": "garch_mu5_K20_p5_tau2",
+   "demand": "garch",
+   "mu": 5,
+   "K": 20,
+   "p": 5,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 20.0,
+    "backorder_cost": 5.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "garch"
+   },
+   "sS": [
+    7,
+    22
+   ],
+   "Qr": [
+    17,
+    7
+   ],
+   "rl_policies": "rl_policies/garch_mu5_K20_p5_tau2.npz"
+  },
+  {
+   "tag": "garch_mu5_K20_p50_tau2",
+   "demand": "garch",
+   "mu": 5,
+   "K": 20,
+   "p": 50,
+   "tau": 2,
+   "env": {
+    "Imax": 60,
+    "backorder_level": 20,
+    "multiple": 1,
+    "holding_cost": 1,
+    "Fixed_cost": 20.0,
+    "backorder_cost": 50.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 5,
+    "std_dev": 2.0,
+    "dmax": 15,
+    "d0": 5,
+    "demand_type": "garch"
+   },
+   "sS": [
+    13,
+    27
+   ],
+   "Qr": [
+    16,
+    13
+   ],
+   "rl_policies": "rl_policies/garch_mu5_K20_p50_tau2.npz"
+  },
+  {
+   "tag": "garch_mu20_K80_p10_tau2",
+   "demand": "garch",
+   "mu": 20,
+   "K": 80,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 240,
+    "backorder_level": 80,
+    "multiple": 4,
+    "holding_cost": 1,
+    "Fixed_cost": 80.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 20,
+    "std_dev": 8.0,
+    "dmax": 60,
+    "d0": 20,
+    "demand_type": "garch"
+   },
+   "sS": [
+    39,
+    93
+   ],
+   "Qr": [
+    68,
+    39
+   ],
+   "rl_policies": "rl_policies/garch_mu20_K80_p10_tau2.npz"
+  },
+  {
+   "tag": "garch_mu100_K400_p10_tau2",
+   "demand": "garch",
+   "mu": 100,
+   "K": 400,
+   "p": 10,
+   "tau": 2,
+   "env": {
+    "Imax": 1200,
+    "backorder_level": 400,
+    "multiple": 20,
+    "holding_cost": 1,
+    "Fixed_cost": 400.0,
+    "backorder_cost": 10.0,
+    "excess_cost": 0,
+    "lead_time": 1,
+    "mean": 100,
+    "std_dev": 40.0,
+    "dmax": 300,
+    "d0": 100,
+    "demand_type": "garch"
+   },
+   "sS": [
+    198,
+    483
+   ],
+   "Qr": [
+    360,
+    195
+   ],
+   "rl_policies": "rl_policies/garch_mu100_K400_p10_tau2.npz"
+  }
+ ]
+}
